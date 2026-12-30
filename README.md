@@ -1,8 +1,8 @@
 # ROAD P1
 
-**[Play ROAD P1](https://road-p1.pages.dev/)**　·　[Release trailer](release-trailer.mp4)　·　[Gameplay](gameplay.mp4)
+**[Play ROAD P1](https://road-p1.pages.dev/)**　·　[Release trailer](https://road-p1.pages.dev/watch/trailer)　·　[Gameplay](https://road-p1.pages.dev/watch/gameplay)
 
-[![A Nissan Skyline throwing up gravel beside Mount Fuji](fuji.jpg)](https://road-p1.pages.dev/)
+[![ROAD P1](road-p1.png)](https://road-p1.pages.dev/)
 
 The first tunnel opens onto an autumn pass. Keep climbing and the trees turn white. On the far side of the mountain, follow the cherry blossoms down to the gravel roads of Fuji.
 
@@ -16,9 +16,9 @@ Pick one of seven cars and take the Grand Loop at your own pace. The game runs i
 
 ## Watch
 
-| [Release trailer · 1080p](release-trailer.mp4) | [Gameplay · 720p](gameplay.mp4) |
+| [Release trailer · 1080p](https://road-p1.pages.dev/watch/trailer) | [Gameplay · 720p](https://road-p1.pages.dev/watch/gameplay) |
 | --- | --- |
-| [![The 918 on Blossom Coast](blossom.jpg)](release-trailer.mp4) | [![Highway Race on the autumn pass](race.jpg)](gameplay.mp4) |
+| [![The 918 on Blossom Coast](blossom.jpg)](https://road-p1.pages.dev/watch/trailer) | [![Highway Race on the autumn pass](race.jpg)](https://road-p1.pages.dev/watch/gameplay) |
 | A night run through the snow, then Ember Pass, Blossom Coast and Fuji. | Ride with the Skyline in free drive and the 911 GT3 on the Highway Race grid. |
 
 ## At the wheel
